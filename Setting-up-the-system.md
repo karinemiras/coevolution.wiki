@@ -1,8 +1,12 @@
 
-
 [**1 - Install requirements for Gazebo**](https://github.com/ci-group/revolve/wiki/Installation-Requirements-for-Gazebo)
 
+***
+
 [**2 - Install Gazebo**](https://github.com/ci-group/revolve/wiki/Installation-Instructions-for-Gazebo)
+
+
+***
 
 **3 - Install Revolve**
 
@@ -10,12 +14,17 @@ https://github.com/ci-group/revolve/wiki/Installation-Requirements-for-Revolve
 
 
 cd $SIM_HOME
+
 git clone https://github.com/karinemiras/revolve.git -b coevolution
+
 cd $SIM_HOME/revolve
+
 mkdir -p build && cd build
 cmake ../cpp \
       -DCMAKE_BUILD_TYPE="Release"
 make -j4
+
+***
 
 **4 - Install TOL-Revolve**
 
@@ -32,23 +41,35 @@ cmake ../cpp \
       -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/build" 
 make -j4
 
+***
+
 **5 - Build the virtual environment**
 
 cd $SIM_HOME/tol-revolve
+
 virtualenv .venv
+
 . .venv/bin/activate
+
 pip install -r requirements.txt
+
+***
 
 **6 - Install Karine's system**
 
 cd $SIM_HOME
+
 git clone https://github.com/karinemiras/coevolution.git
 
 cd $SIM_HOME/coevolution
+
 mkdir experiments
+
+***
 
 **7 - Run default experiment**
 
 cd $SIM_HOME/tol-revolve/scripts/offline-evolve
+
 python start.py
 
