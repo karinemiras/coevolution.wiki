@@ -33,7 +33,7 @@ make -j4
 cd $SIM_HOME
 git clone https://github.com/karinemiras/tol-revolve.git -b coevolution
 
-cd $SIM_HOME/tol-revolve
+cd tol-revolve
 
 mkdir -p build && cd build 
 
@@ -69,6 +69,14 @@ Install mlpack, armadillo, and yaml-cpp.
 cd $SIM_HOME
 
 git clone https://github.com/karinemiras/coevolution.git
+
+cd coevolution
+
+mkdir -p build && cd build 
+
+cmake ..
+
+make -j4
 
 cd $SIM_HOME/coevolution
 
