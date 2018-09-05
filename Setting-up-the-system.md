@@ -61,7 +61,7 @@ pip install -r requirements.txt
 **6 - Install requirements for Indirect-encoding system**
  
 
-Install mlpack, armadillo, and yaml-cpp.
+Install mlpack and armadillo.
 
 Install boost-python:
 
