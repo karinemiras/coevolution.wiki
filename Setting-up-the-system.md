@@ -12,40 +12,42 @@
 
 https://github.com/ci-group/revolve/wiki/Installation-Requirements-for-Revolve
 
-
+```
 cd $SIM_HOME
 
 git clone https://github.com/karinemiras/revolve.git -b coevolution
 
-cd $SIM_HOME/revolve
-
+cd revolve
 mkdir -p build && cd build
 cmake ../cpp \
       -DCMAKE_BUILD_TYPE="Release" \
       -DLOCAL_BUILD_DIR=1 
 make -j4
+```
 
 ***
 
 **4 - Install TOL-Revolve**
 
-
+```
 cd $SIM_HOME
 git clone https://github.com/karinemiras/tol-revolve.git -b coevolution
 
 cd $SIM_HOME/tol-revolve
 
-mkdir -p build && cd build
+mkdir -p build && cd build 
 
 cmake ../cpp \
       -DCMAKE_BUILD_TYPE="Release" \
       -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/build" 
 make -j4
+```
 
 ***
 
 **5 - Build the virtual environment**
 
+```
 cd $SIM_HOME/tol-revolve
 
 virtualenv .venv
@@ -53,11 +55,11 @@ virtualenv .venv
 . .venv/bin/activate
 
 pip install -r requirements.txt
-
+```
 ***
 
 **6 - Install Karine's system**
-
+```
 cd $SIM_HOME
 
 git clone https://github.com/karinemiras/coevolution.git
@@ -65,12 +67,12 @@ git clone https://github.com/karinemiras/coevolution.git
 cd $SIM_HOME/coevolution
 
 mkdir experiments
-
+```
 ***
 
 **7 - Run default experiment**
-
+```
 cd $SIM_HOME/tol-revolve/scripts/offline-evolve
 
 python start.py
-
+```
