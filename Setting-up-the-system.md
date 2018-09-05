@@ -74,7 +74,7 @@ sh bootstrap.sh
 ./b2 install
 
 
-clone https://github.com/mlpack/mlpack
+git clone https://github.com/mlpack/mlpack
 cd mlpack
 mkdir build
 cd build
