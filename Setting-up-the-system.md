@@ -8,6 +8,7 @@
 
 https://github.com/ci-group/revolve/wiki/Installation-Requirements-for-Revolve
 
+
 cd $SIM_HOME
 git clone https://github.com/karinemiras/revolve.git -b coevolution
 cd $SIM_HOME/revolve
@@ -18,10 +19,15 @@ make -j4
 
 **4 - Install TOL-Revolve**
 
+
 cd $SIM_HOME
+
 git clone https://github.com/karinemiras/tol-revolve.git -b coevolution
+
 cd $SIM_HOME/tol-revolve
+
 mkdir -p build && cd build
+
 cmake ../cpp \
       -DCMAKE_BUILD_TYPE="Release" \
       -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/build" 
