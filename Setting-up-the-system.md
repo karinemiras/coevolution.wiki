@@ -62,6 +62,7 @@ pip install -r requirements.txt
 
  ```
 brew install armadillo
+brew link --overwrite armadillo
 ```
 Download and install: http://netcologne.dl.sourceforge.net/project/boost/boost/1.60.0/boost_1_60_0.tar.gz
 
