@@ -59,9 +59,11 @@ pip install -r requirements.txt
 ***
 
 **6 - Install requirements for Indirect-encoding system**
- 
 
-Install mlpack and armadillo.
+ ```
+brew install armadillo
+```
+Install mlpack and ....
 
 Install boost-python:
 
