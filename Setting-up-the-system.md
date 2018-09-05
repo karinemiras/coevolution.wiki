@@ -21,7 +21,6 @@ make -j4
 
 
 cd $SIM_HOME
-
 git clone https://github.com/karinemiras/tol-revolve.git -b coevolution
 
 cd $SIM_HOME/tol-revolve
@@ -44,6 +43,7 @@ pip install -r requirements.txt
 
 cd $SIM_HOME
 git clone https://github.com/karinemiras/coevolution.git
+
 cd $SIM_HOME/coevolution
 mkdir experiments
 
