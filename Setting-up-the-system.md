@@ -58,7 +58,13 @@ pip install -r requirements.txt
 ```
 ***
 
-**6 - Install Karine's system**
+**6 - Install requirements for Indirect-encoding system**
+ 
+
+Install mlpack, armadillo, and yaml-cpp.
+ 
+
+**7 - Install Indirect-encoding system**
 ```
 cd $SIM_HOME
 
@@ -70,7 +76,7 @@ mkdir experiments
 ```
 ***
 
-**7 - Run default experiment**
+**8 - Run default experiment**
 ```
 cd $SIM_HOME/tol-revolve/scripts/offline-evolve
 
