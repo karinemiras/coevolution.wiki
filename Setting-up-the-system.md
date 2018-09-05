@@ -72,9 +72,16 @@ cd boost_1_60_0
 sh bootstrap.sh
 ./b2
 ./b2 install
- ```
 
-Install mlpack and ....
+
+clone https://github.com/mlpack/mlpack
+cd mlpack
+mkdir build
+cd build
+cmake ..
+make
+make install
+ ```
 
 Install boost-python:
 
