@@ -21,7 +21,8 @@ cd $SIM_HOME/revolve
 
 mkdir -p build && cd build
 cmake ../cpp \
-      -DCMAKE_BUILD_TYPE="Release"
+      -DCMAKE_BUILD_TYPE="Release" \
+      -DLOCAL_BUILD_DIR=1 
 make -j4
 
 ***
