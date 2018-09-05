@@ -7,6 +7,7 @@
 
 
 ***
+from now on instructions are only for Mac. Please try to adapt it to Ubuntu if you need.
 
 **3 - Install Revolve**
 
