@@ -89,7 +89,7 @@ make install
 Install boost-python:
 
 ```
-brew install --build-from-source --fresh -vd --with-python3 boost-python
+brew install boost-python
 ```
 
 **7 - Install Indirect-encoding system**
