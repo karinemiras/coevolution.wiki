@@ -1,3 +1,5 @@
+Follow all steps in this page, ignoring the "See next:" shortcuts of the links pages.
+
 
 [**1 - Install requirements for Gazebo**](https://github.com/ci-group/revolve/wiki/Installation-Requirements-for-Gazebo)
 
@@ -7,7 +9,7 @@
 
 
 ***
-from now on instructions are only for Mac. Please try to adapt it to Ubuntu if you need.
+From now on instructions are only for Mac. Please try to adapt it to Ubuntu if you need.
 
 **3 - Install Revolve**
 
