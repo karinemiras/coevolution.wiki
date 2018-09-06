@@ -106,6 +106,8 @@ cmake ..
 
 make -j4
 
+make install
+
 cd $SIM_HOME/l-system
 
 mkdir experiments
