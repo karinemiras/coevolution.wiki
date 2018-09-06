@@ -145,12 +145,12 @@ rm -rf .venv/
 ```
 ***
 
-C - If your boots-python is not recognized or does not link, try to update the cmake file path in l-system/lsystem/python/CMakeLists.txt according to your python installation. 
+C - If your boost-python is not recognized or does not link, try to update the cmake file in l-system/lsystem/python/CMakeLists.txt according to your python installation. 
 
 ```
 find_package(Boost REQUIRED COMPONENTS python)
 ```
-Replace "python" for the right one, and to find out which one is the righ, run:
+Replace the "python" above for the right one string, and to find out which one is the right one, run:
 
 ```
  ls /usr/local/lib/libboost_python*
