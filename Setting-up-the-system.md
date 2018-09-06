@@ -166,6 +166,7 @@ cd $SIM_HOME/gazebo/build
 make uninstall
 brew uninstall $(brew list) -f
 brew prune
+```
 
 `brew doctor` to check if there is more to clean, and just delete it.
 
@@ -176,5 +177,6 @@ rm -rf  /usr/local/lib/python2.7
 Sometimes it is enough just reinstalling python 2 (and in extreme cases removing python 3):
 ```
 brew reinstall python@2
+
 brew uninstall python3
 ```
