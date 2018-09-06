@@ -93,6 +93,9 @@ brew install boost-python
 ```
 
 **7 - Install Indirect-encoding system**
+
+- make sure this installation is done AFTER loading the .venv
+
 ```
 cd $SIM_HOME
 
