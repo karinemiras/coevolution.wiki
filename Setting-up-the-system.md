@@ -135,9 +135,18 @@ A - Make sure that a library you have installed is linked.
 brew link #lib#
 ```
 Maybe it will not work and provide you a command to force the link.
+
 ***
 
-B - If you are hopeless because the whole installation seems to be doomed, try to uninstall everything.
+B - If you damage your virtual environment, deactivate it, remove, and then create it again.
+
+```
+deactivate
+rm -rf .venv/
+```
+***
+
+C - If you are hopeless because the whole installation seems to be doomed, try to uninstall everything, and then start it again.
 ```
 cd $SIM_HOME/gazebo/build
 make uninstall
