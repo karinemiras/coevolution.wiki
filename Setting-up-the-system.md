@@ -63,6 +63,7 @@ pip install -r requirements.txt
  ```
 brew install armadillo
 brew link --overwrite armadillo
+brew install graphviz --with-quartz
 ```
 Download and install: http://netcologne.dl.sourceforge.net/project/boost/boost/1.60.0/boost_1_60_0.tar.gz
 
