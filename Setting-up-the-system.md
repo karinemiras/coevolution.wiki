@@ -126,7 +126,7 @@ python start.py
 ***
 ***
 
-** Trouble shooting **
+[** Trouble shooting **]
 
 1 - Make sure that a library you have installed is linked.
 
