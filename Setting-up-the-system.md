@@ -139,14 +139,14 @@ Maybe it will not work and provide you a command to force the link.
 
 B - If you are hopeless because the whole installation seems to be doomed, try to uninstall everything.
 ```
-cd <path_to>/gazebo/build
+cd $SIM_HOME/gazebo/build
 make uninstall
 brew uninstall $(brew list) -f
 brew prune
 
 `brew doctor` to check if there is more to clean, and just delete it.
 
-Msg: Python folder was not writable anymore:
+And if you get any message suggesting that Python's folder was not writable anymore, just remove it:
 rm -rf  /usr/local/lib/python2.7
 
 ```
