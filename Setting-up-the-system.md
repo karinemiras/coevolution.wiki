@@ -98,7 +98,7 @@ cd $SIM_HOME
 
 git clone https://github.com/karinemiras/coevolution.git l-system
 
-cd coevolution
+cd l-system
 
 mkdir -p build && cd build 
 
@@ -106,7 +106,7 @@ cmake ..
 
 make -j4
 
-cd $SIM_HOME/coevolution
+cd $SIM_HOME/l-system
 
 mkdir experiments
 ```
