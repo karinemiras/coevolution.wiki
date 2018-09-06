@@ -96,7 +96,7 @@ brew install boost-python
 ```
 cd $SIM_HOME
 
-git clone https://github.com/karinemiras/coevolution.git
+git clone https://github.com/karinemiras/coevolution.git l-system
 
 cd coevolution
 
