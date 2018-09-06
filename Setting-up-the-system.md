@@ -125,9 +125,8 @@ python start.py
 ```
 
 ***
-
-
 **Troubleshooting**
+***
 
 A - Make sure that a library you have installed is linked.
 
@@ -155,7 +154,12 @@ brew prune
 
 `brew doctor` to check if there is more to clean, and just delete it.
 
-And if you get any message suggesting that Python's folder was not writable anymore, just remove it:
+And if you get any message suggesting that Python's folder was not writable anymore, just remove it, and then install it again:
+```
 rm -rf  /usr/local/lib/python2.7
-
+```
+Sometimes it is enough just reinstalling python 2 (and in extreme cases removing python 3):
+```
+brew reinstall python@2
+brew uninstall python3
 ```
