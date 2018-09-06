@@ -94,7 +94,7 @@ brew install boost-python
 
 **7 - Install Indirect-encoding system**
 
-- make sure this installation is done AFTER loading the .venv
+- make sure the Indirect-encoding system installation is done AFTER loading the .venv
 
 ```
 cd $SIM_HOME
@@ -127,12 +127,26 @@ python start.py
 ***
 
 
-** Trouble shooting **
+**Troubleshooting**
 
-a - Make sure that a library you have installed is linked.
+A - Make sure that a library you have installed is linked.
 
 ```
 brew link #lib#
 ```
 Maybe it will not work and provide you a command to force the link.
 ***
+
+B - If you are hopeless because the whole installation seems to be doomed, try to uninstall everything.
+```
+cd <path_to>/gazebo/build
+make uninstall
+brew uninstall $(brew list) -f
+brew prune
+
+`brew doctor` to check if there is more to clean, and just delete it.
+
+Msg: Python folder was not writable anymore:
+rm -rf  /usr/local/lib/python2.7
+
+```
