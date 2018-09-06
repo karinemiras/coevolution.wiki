@@ -54,7 +54,7 @@ cd $SIM_HOME/tol-revolve
 
 virtualenv .venv
 
-. .venv/bin/activate
+source .venv/bin/activate
 
 pip install -r requirements.txt
 ```
@@ -123,3 +123,15 @@ cd $SIM_HOME/tol-revolve/scripts/offline-evolve
 
 python start.py
 ```
+***
+***
+
+** Trouble shooting **
+
+1 - Make sure that a library you have installed is linked.
+
+```
+brew link #lib#
+```
+Maybe it will not work and provide you a command to force the link.
+***
