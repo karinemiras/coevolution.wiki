@@ -123,12 +123,13 @@ cd $SIM_HOME/tol-revolve/scripts/offline-evolve
 
 python start.py
 ```
-***
+
 ***
 
-[** Trouble shooting **]
 
-1 - Make sure that a library you have installed is linked.
+** Trouble shooting **
+
+a - Make sure that a library you have installed is linked.
 
 ```
 brew link #lib#
