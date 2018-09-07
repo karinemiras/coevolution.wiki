@@ -180,3 +180,10 @@ brew reinstall python@2
 
 brew uninstall python3
 ```
+
+***
+**Hints**
+***
+
+Some installation commands are concatenated in the tutorial. Ex.: brew install ogre \ sdformat3
+But sometimes if you run concatenate commands, it might be hard to see if any of them failed. So try to break the commands into independent install commands, and run them separately.
