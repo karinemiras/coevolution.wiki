@@ -49,6 +49,10 @@ make -j4
 
 **5 - Build the virtual environment**
 
+Note that whenever you need to source the virtual environment, you must be inside tol-revolve.
+
+Note more, everytime you close the terminal, you must source the virtual environment again before you run the system, but there is no need for the third step (requirements).
+
 ```
 cd $SIM_HOME/tol-revolve
 
