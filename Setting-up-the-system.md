@@ -190,3 +190,5 @@ But sometimes if you run concatenate commands, it might be hard to see if any of
 
 B - Install CLion as an editor. Students have a license from the VU.
 
+C - Sometimes a library will fail to install, but just because the server where you must download it from is temporarily out of work, so just wait.
+
