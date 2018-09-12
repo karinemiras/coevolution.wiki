@@ -9,11 +9,12 @@ Follow all steps in this page, ignoring the "See next:" shortcuts of the links p
 
 
 ***
-From now on instructions are only for Mac. Please try to adapt it to Ubuntu if you need.
 
 **3 - Install Revolve**
 
 https://github.com/ci-group/revolve/wiki/Installation-Requirements-for-Revolve
+
+From now on instructions are only for Mac. Please try to adapt it to Ubuntu if you need.
 
 ```
 cd $SIM_HOME
