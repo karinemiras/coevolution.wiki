@@ -91,11 +91,6 @@ make -j4
 make install
  ```
 
-Install boost-python:
-
-```
-brew install boost-python
-```
 
 **7 - Install Indirect-encoding system**
 
@@ -150,7 +145,13 @@ rm -rf .venv/
 ```
 ***
 
-C - If your boost-python is not recognized or does not link, try to update the cmake file in l-system/lsystem/python/CMakeLists.txt according to your python installation. 
+C - If your boost-python is not recognized or does not link, try to reinstall it.
+
+
+```
+brew install boost-python
+```
+Update the cmake file in l-system/lsystem/python/CMakeLists.txt according to your python installation. 
 
 ```
 find_package(Boost REQUIRED COMPONENTS python)
