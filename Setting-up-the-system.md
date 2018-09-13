@@ -145,18 +145,18 @@ rm -rf .venv/
 ```
 ***
 
-C - If your boost-python is not recognized or does not link, try to reinstall it.
+C - If your boost-python is not recognized, try to install it again.
 
 
 ```
 brew install boost-python
 ```
-Update the cmake file in l-system/lsystem/python/CMakeLists.txt according to your python installation. 
+Or...if it does not link, update the cmake file in l-system/lsystem/python/CMakeLists.txt according to your python installation. 
 
 ```
 find_package(Boost REQUIRED COMPONENTS python)
 ```
-Replace the "python" above for the right one string, and to find out which one is the right one, run:
+Or/and...replace the "python" above for the right one string, and to find out which one is the right one, run:
 
 ```
  ls /usr/local/lib/libboost_python*
