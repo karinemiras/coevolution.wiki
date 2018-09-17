@@ -26,7 +26,7 @@ mkdir -p build && cd build
 cmake ../cpp \
       -DCMAKE_BUILD_TYPE="Release" \
       -DLOCAL_BUILD_DIR=1 
-make -j4
+make 
 ```
 
 ***
@@ -43,7 +43,7 @@ mkdir -p build && cd build
 cmake ../cpp \
       -DCMAKE_BUILD_TYPE="Release" \
       -DREVOLVE_BUILD_PATH="`pwd`/../../revolve/build" 
-make -j4
+make 
 ```
 
 ***
@@ -87,7 +87,7 @@ cd mlpack
 mkdir build
 cd build
 cmake ..
-make -j4
+make 
 make install
  ```
 
@@ -107,7 +107,7 @@ mkdir -p build && cd build
 
 cmake ..
 
-make -j4
+make 
 
 make install
 
