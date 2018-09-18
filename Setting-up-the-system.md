@@ -186,6 +186,19 @@ brew reinstall python@2
 
 brew uninstall python3
 ```
+***
+
+E - If your experiments does not start, but gets stuck in:
+
+```
+Launching all processes...
+Launching analyzer...
+Body analyzer ready
+Launching Gazebo...
+```
+
+Try to make sure there is no zombie Gazebo process running, and if there is kill it. Possible strings for the name of the process would be "gzserver", "gazebo" or "analyzer".
+
 
 ***
 **Hints**
