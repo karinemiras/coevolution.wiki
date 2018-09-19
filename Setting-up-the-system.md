@@ -81,7 +81,7 @@ make
 make install
  ```
 
-If mlpack fails because of boost, download and isntall boost from here:
+If mlpack fails because of boost, download and install boost from here:
  http://netcologne.dl.sourceforge.net/project/boost/boost/1.60.0/boost_1_60_0.tar.gz
 
  ```
