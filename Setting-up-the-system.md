@@ -71,16 +71,6 @@ pip install -r requirements.txt
 brew install armadillo
 brew link --overwrite armadillo
 brew install graphviz --with-quartz
-```
-Download and install: http://netcologne.dl.sourceforge.net/project/boost/boost/1.60.0/boost_1_60_0.tar.gz
-
- ```
-tar zxvf boost_1_60_0.tar.gz
-cd boost_1_60_0
-sh bootstrap.sh
-./b2
-./b2 install
-
 
 git clone https://github.com/mlpack/mlpack
 cd mlpack
@@ -89,6 +79,18 @@ cd build
 cmake ..
 make 
 make install
+ ```
+
+If mlpack fails because of boost, download and isntall boost from here:
+
+Download and install: http://netcologne.dl.sourceforge.net/project/boost/boost/1.60.0/boost_1_60_0.tar.gz
+
+ ```
+tar zxvf boost_1_60_0.tar.gz
+cd boost_1_60_0
+sh bootstrap.sh
+./b2
+./b2 install
  ```
 
 
