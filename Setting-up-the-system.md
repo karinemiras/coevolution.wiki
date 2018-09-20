@@ -81,7 +81,8 @@ sh bootstrap.sh
 brew install armadillo
 brew link --overwrite armadillo
 brew install graphviz --with-quartz
-
+ ```
+ ```
 git clone https://github.com/mlpack/mlpack
 cd mlpack
 mkdir build
