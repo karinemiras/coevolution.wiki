@@ -67,6 +67,16 @@ pip install -r requirements.txt
 
 **6 - Install requirements for Indirect-encoding system**
 
+Download and install:
+ http://netcologne.dl.sourceforge.net/project/boost/boost/1.60.0/boost_1_60_0.tar.gz
+
+ ```
+tar zxvf boost_1_60_0.tar.gz
+cd boost_1_60_0
+sh bootstrap.sh
+./b2
+./b2 install
+ ```
  ```
 brew install armadillo
 brew link --overwrite armadillo
@@ -79,17 +89,6 @@ cd build
 cmake ..
 make 
 make install
- ```
-
-If mlpack fails because of boost, download and install boost from here:
- http://netcologne.dl.sourceforge.net/project/boost/boost/1.60.0/boost_1_60_0.tar.gz
-
- ```
-tar zxvf boost_1_60_0.tar.gz
-cd boost_1_60_0
-sh bootstrap.sh
-./b2
-./b2 install
  ```
 
 
