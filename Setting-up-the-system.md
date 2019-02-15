@@ -67,6 +67,11 @@ pip install -r requirements.txt
 
 **6 - Install requirements for Indirect-encoding system**
 
+brew install boost-python
+brew install graphviz --with-quartz
+
+...bellow requirements are needed only if you wanna perform novelty search
+
 Download and install:
  http://netcologne.dl.sourceforge.net/project/boost/boost/1.60.0/boost_1_60_0.tar.gz
 
@@ -80,7 +85,7 @@ sh bootstrap.sh
  ```
 brew install armadillo
 brew link --overwrite armadillo
-brew install graphviz --with-quartz
+
  ```
  ```
 git clone https://github.com/mlpack/mlpack
@@ -146,13 +151,7 @@ rm -rf .venv/
 ```
 ***
 
-C - If your boost-python is not recognized, try to install it again.
-
-
-```
-brew install boost-python
-```
-Or...if it does not link, update the cmake file in l-system/lsystem/python/CMakeLists.txt according to your python installation. 
+C - If your python booats does not work, update the cmake file in l-system/lsystem/python/CMakeLists.txt according to your python installation. 
 
 ```
 find_package(Boost REQUIRED COMPONENTS python)
