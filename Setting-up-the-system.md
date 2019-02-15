@@ -68,6 +68,7 @@ pip install -r requirements.txt
 **6 - Install requirements for Indirect-encoding system**
 
 brew install boost-python
+
 brew install graphviz --with-quartz
 
 ...bellow requirements are needed only if you wanna perform novelty search
